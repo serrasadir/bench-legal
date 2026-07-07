@@ -1,0 +1,684 @@
+<title>Bench — Privacy Policy &amp; Terms of Service</title>
+<meta name="description" content="Privacy Policy and Terms of Service for Bench.">
+<style>
+  :root {
+    --ground: #EDEFE6;
+    --surface: #F7F8F1;
+    --ink: #1B2A20;
+    --ink-soft: #48594C;
+    --ink-faint: #7C8A78;
+    --rule: #D7DACA;
+    --accent: #2F5D42;
+    --accent-ink: #F7F8F1;
+    --accent-soft: #DCE6DA;
+    --clay: #A9683A;
+    --clay-soft: #EFDFCB;
+    --mono-ink: #405142;
+    --focus: #2F5D42;
+    --shadow: 0 1px 2px rgba(27, 42, 32, 0.06), 0 8px 24px rgba(27, 42, 32, 0.05);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #121A14;
+      --surface: #182219;
+      --ink: #E7ECE2;
+      --ink-soft: #AEBBA8;
+      --ink-faint: #71806E;
+      --rule: #2B3A2C;
+      --accent: #7FC79A;
+      --accent-ink: #0E1610;
+      --accent-soft: #223529;
+      --clay: #D9A374;
+      --clay-soft: #2E2418;
+      --mono-ink: #9FB09A;
+      --focus: #7FC79A;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --ground: #121A14;
+    --surface: #182219;
+    --ink: #E7ECE2;
+    --ink-soft: #AEBBA8;
+    --ink-faint: #71806E;
+    --rule: #2B3A2C;
+    --accent: #7FC79A;
+    --accent-ink: #0E1610;
+    --accent-soft: #223529;
+    --clay: #D9A374;
+    --clay-soft: #2E2418;
+    --mono-ink: #9FB09A;
+    --focus: #7FC79A;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.35);
+  }
+
+  :root[data-theme="light"] {
+    --ground: #EDEFE6;
+    --surface: #F7F8F1;
+    --ink: #1B2A20;
+    --ink-soft: #48594C;
+    --ink-faint: #7C8A78;
+    --rule: #D7DACA;
+    --accent: #2F5D42;
+    --accent-ink: #F7F8F1;
+    --accent-soft: #DCE6DA;
+    --clay: #A9683A;
+    --clay-soft: #EFDFCB;
+    --mono-ink: #405142;
+    --focus: #2F5D42;
+    --shadow: 0 1px 2px rgba(27, 42, 32, 0.06), 0 8px 24px rgba(27, 42, 32, 0.05);
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .heading-face {
+    font-family: -apple-system, "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+
+  .mono-face {
+    font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+  }
+
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* ---------- Masthead ---------- */
+
+  .masthead {
+    border-bottom: 1px solid var(--rule);
+    background: var(--surface);
+  }
+
+  .masthead-inner {
+    max-width: 74rem;
+    margin: 0 auto;
+    padding: 2.6rem 2rem 2.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+
+  .mark {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .mark-glyph {
+    width: 2rem;
+    height: 2rem;
+    flex: none;
+  }
+
+  .mark-word {
+    font-family: -apple-system, "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 1.15rem;
+    letter-spacing: 0.01em;
+  }
+
+  .masthead h1 {
+    font-family: -apple-system, "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.9rem, 4vw, 2.6rem);
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    margin: 0;
+    text-wrap: balance;
+    max-width: 30ch;
+  }
+
+  .masthead .sub {
+    color: var(--ink-soft);
+    font-size: 1.02rem;
+    max-width: 46ch;
+    margin: 0;
+  }
+
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 0.4rem;
+  }
+
+  .meta-chip {
+    font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+    font-size: 0.76rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--mono-ink);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 0.32rem 0.75rem;
+  }
+
+  /* ---------- Doc switcher ---------- */
+
+  .switcher {
+    max-width: 74rem;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .switcher-tabs {
+    display: flex;
+    gap: 0.4rem;
+    margin-top: 1.4rem;
+  }
+
+  .switcher-tabs a {
+    text-decoration: none;
+    font-family: -apple-system, "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+    padding: 0.6rem 1.1rem;
+    border-radius: 10px 10px 0 0;
+    border: 1px solid transparent;
+  }
+
+  .tab-privacy:target ~ .switcher .switcher-tabs .tab-link-privacy,
+  body:not(:has(.tab-terms:target)) .switcher .switcher-tabs .tab-link-privacy {
+    color: var(--accent);
+    background: var(--ground);
+    border-color: var(--rule);
+    border-bottom-color: var(--ground);
+    margin-bottom: -1px;
+  }
+
+  .tab-terms:target ~ .switcher .switcher-tabs .tab-link-terms {
+    color: var(--accent);
+    background: var(--ground);
+    border-color: var(--rule);
+    border-bottom-color: var(--ground);
+    margin-bottom: -1px;
+  }
+
+  /* ---------- Layout ---------- */
+
+  .layout {
+    max-width: 74rem;
+    margin: 0 auto;
+    padding: 2.4rem 2rem 6rem;
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 1fr);
+    gap: 3.2rem;
+    align-items: start;
+  }
+
+  .doc-anchor { scroll-margin-top: 1rem; }
+
+  .doc { display: none; }
+  .doc-privacy { display: block; }
+  body:has(.tab-terms:target) .doc-privacy { display: none; }
+  body:has(.tab-terms:target) .doc-terms { display: block; }
+
+  nav.waypoints {
+    position: sticky;
+    top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05rem;
+    border-left: 2px solid var(--rule);
+    padding-left: 1.1rem;
+  }
+
+  nav.waypoints .wp-label {
+    font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin: 0 0 0.6rem;
+  }
+
+  nav.waypoints a {
+    text-decoration: none;
+    color: var(--ink-soft);
+    font-family: -apple-system, "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 0.86rem;
+    padding: 0.42rem 0;
+    display: flex;
+    gap: 0.55rem;
+    line-height: 1.3;
+  }
+
+  nav.waypoints a:hover { color: var(--accent); }
+
+  nav.waypoints .wp-num {
+    font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+    color: var(--mono-ink);
+    flex: none;
+  }
+
+  /* ---------- Document body ---------- */
+
+  .doc-intro {
+    color: var(--ink-soft);
+    font-size: 1.05rem;
+    max-width: 62ch;
+    margin: 0 0 2.4rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  section.article {
+    max-width: 62ch;
+    margin: 0 0 2.6rem;
+    scroll-margin-top: 1.5rem;
+  }
+
+  section.article h2 {
+    font-family: -apple-system, "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 1.32rem;
+    font-weight: 700;
+    letter-spacing: -0.005em;
+    margin: 0 0 0.9rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.7rem;
+    text-wrap: balance;
+  }
+
+  section.article h2 .num {
+    font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--accent);
+  }
+
+  section.article h3 {
+    font-family: -apple-system, "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 1.4rem 0 0.5rem;
+  }
+
+  section.article p { margin: 0 0 1rem; }
+  section.article p:last-child { margin-bottom: 0; }
+
+  section.article ul {
+    margin: 0 0 1rem;
+    padding-left: 1.3rem;
+  }
+  section.article li { margin-bottom: 0.5rem; }
+  section.article li:last-child { margin-bottom: 0; }
+
+  section.article strong { color: var(--ink); }
+
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 1.1rem 1.3rem;
+    margin: 1.2rem 0;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    box-shadow: var(--shadow);
+  }
+
+  .callout strong { color: var(--ink); }
+
+  .fill-in {
+    background: var(--clay-soft);
+    color: var(--clay);
+    font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+    font-size: 0.85em;
+    padding: 0.1em 0.45em;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0 1.4rem;
+    font-size: 0.92rem;
+  }
+
+  table.data-table th, table.data-table td {
+    text-align: left;
+    padding: 0.55rem 0.7rem;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+
+  table.data-table th {
+    font-family: -apple-system, "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    font-weight: 600;
+  }
+
+  .table-wrap { overflow-x: auto; margin: 0 0 1.4rem; }
+  .table-wrap table { margin: 0; }
+
+  footer.colophon {
+    border-top: 1px solid var(--rule);
+    margin-top: 1rem;
+  }
+
+  footer.colophon .inner {
+    max-width: 74rem;
+    margin: 0 auto;
+    padding: 1.6rem 2rem 2.4rem;
+    color: var(--ink-faint);
+    font-size: 0.82rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  @media (max-width: 860px) {
+    .layout {
+      grid-template-columns: 1fr;
+      gap: 1.6rem;
+    }
+    nav.waypoints {
+      position: static;
+      flex-direction: row;
+      flex-wrap: wrap;
+      border-left: none;
+      border-bottom: 1px solid var(--rule);
+      padding-left: 0;
+      padding-bottom: 1rem;
+      gap: 0.4rem 0.9rem;
+    }
+    nav.waypoints .wp-label { width: 100%; margin-bottom: 0.2rem; }
+    nav.waypoints a { padding: 0.15rem 0; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    a { transition: color 0.15s ease; }
+  }
+</style>
+
+<a id="top"></a>
+<span class="doc-anchor tab-privacy" id="privacy"></span>
+<span class="doc-anchor tab-terms" id="terms"></span>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="mark">
+      <svg class="mark-glyph" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M4 22h24M6 22v-4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4M8 16v-3M24 16v-3M4 26h24" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="mark-word heading-face">Bench</span>
+    </div>
+    <h1>Privacy Policy &amp; Terms of Service</h1>
+    <p class="sub">The legal fine print for the app that gets you off the couch and onto an actual one. Plain language where we could manage it.</p>
+    <div class="meta-row">
+      <span class="meta-chip">Effective 8 Jul 2026</span>
+      <span class="meta-chip">Applies to iOS &amp; Android</span>
+    </div>
+  </div>
+  <div class="switcher">
+    <div class="switcher-tabs">
+      <a href="#privacy" class="tab-link-privacy">Privacy Policy</a>
+      <a href="#terms" class="tab-link-terms">Terms of Service</a>
+    </div>
+  </div>
+</header>
+
+<div class="doc doc-privacy">
+<div class="layout">
+  <nav class="waypoints" aria-label="Privacy Policy sections">
+    <p class="wp-label">On this page</p>
+    <a href="#p-intro"><span class="wp-num">00</span>Overview</a>
+    <a href="#p-collect"><span class="wp-num">01</span>What we collect</a>
+    <a href="#p-use"><span class="wp-num">02</span>How we use it</a>
+    <a href="#p-share"><span class="wp-num">03</span>Who we share it with</a>
+    <a href="#p-location"><span class="wp-num">04</span>Location data</a>
+    <a href="#p-choices"><span class="wp-num">05</span>Your choices</a>
+    <a href="#p-retention"><span class="wp-num">06</span>Retention &amp; deletion</a>
+    <a href="#p-children"><span class="wp-num">07</span>Children</a>
+    <a href="#p-security"><span class="wp-num">08</span>Security</a>
+    <a href="#p-changes"><span class="wp-num">09</span>Changes</a>
+    <a href="#p-contact"><span class="wp-num">10</span>Contact</a>
+  </nav>
+
+  <main>
+    <p class="doc-intro" id="p-intro">
+      Bench is a map of benches, worth sitting on, submitted by people who actually sat on them. This policy explains what we collect when you use it, why, and what say you have over it. It covers the Bench mobile app on iOS and Android.
+    </p>
+
+    <section class="article" id="p-collect">
+      <h2><span class="num">01</span>What we collect</h2>
+      <p>Everything below is either something you gave us directly, or something the app generates as a byproduct of you using it. We don't buy data about you from anyone.</p>
+
+      <h3>Account information</h3>
+      <ul>
+        <li><strong>Email address and password</strong>, used to create and secure your account (password is never stored in readable form — authentication is handled by our infrastructure provider, Supabase).</li>
+        <li><strong>Username and display name</strong>, shown publicly on your profile and next to anything you post.</li>
+        <li><strong>Profile photo</strong>, if you choose to add one.</li>
+        <li><strong>Age and gender</strong>, both optional. These are private — visible only to you, never shown on your public profile.</li>
+      </ul>
+
+      <h3>Content you create</h3>
+      <ul>
+        <li>Benches you add: description, category tags, a photo, and the GPS coordinates of the bench itself.</li>
+        <li>Ratings (1–5 stars) and written reviews or comments you leave on benches, including any photo attached to a review.</li>
+        <li>Replies to other people's comments.</li>
+      </ul>
+
+      <h3>Social activity</h3>
+      <ul>
+        <li>Who you follow, and who follows you.</li>
+        <li>Users you block, and reports you file against content or people.</li>
+        <li>Badges earned and experience points, both derived automatically from things you do in the app (discovering benches, rating, reviewing) — nothing extra to submit.</li>
+      </ul>
+
+      <h3>Device &amp; notification data</h3>
+      <p>If you turn on notifications in Settings, we store a push token issued by Apple or Google for your device, along with which platform it's for (iOS or Android), so we know where to deliver a notification. If you turn notifications off, we stop sending to that token.</p>
+    </section>
+
+    <section class="article" id="p-use">
+      <h2><span class="num">02</span>How we use it</h2>
+      <p>In short: to run the app, and nothing else. Specifically, we use your information to:</p>
+      <ul>
+        <li>Show you a map of nearby benches, and let you add your own.</li>
+        <li>Attribute your ratings, reviews, and discoveries to your account, and show them to other users.</li>
+        <li>Calculate your Explorer level, rank, and badge progress.</li>
+        <li>Send you a notification, if you've enabled them, when something happens that involves you — someone follows you, rates or comments on a bench you added, replies to your comment, or you're close to a new level or badge.</li>
+        <li>Enforce the rules in these terms — reviewing reports, and suspending or removing accounts that violate them.</li>
+      </ul>
+      <div class="callout">We do not use your data for advertising, and we do not sell it, license it, or trade it to anyone. There is no ad network integrated into Bench.</div>
+    </section>
+
+    <section class="article" id="p-share">
+      <h2><span class="num">03</span>Who we share it with</h2>
+      <p>Bench is a small app, and we keep the list of parties who touch your data short:</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr><th>Who</th><th>What they see</th><th>Why</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Supabase</td><td>All account, content, and location data</td><td>Our database, authentication, and file storage provider — everything you see in the app lives here.</td></tr>
+            <tr><td>Expo / EAS</td><td>Your push token, notification text</td><td>Relays notifications to Apple's and Google's push services on our behalf.</td></tr>
+            <tr><td>Google Maps</td><td>Approximate map viewport (Android only)</td><td>Renders the map itself. iOS uses Apple's own Maps, not Google's.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>None of these providers are permitted to use your data for their own purposes — they process it only to provide the service Bench relies on. We may also disclose information if required by law, or to protect the safety of Bench users.</p>
+    </section>
+
+    <section class="article" id="p-location">
+      <h2><span class="num">04</span>Location data</h2>
+      <p>Bench is fundamentally about where you are, so location matters more here than in most apps. Specifically:</p>
+      <ul>
+        <li>Your live GPS position is used to center the map on you, and to confirm you're within 50 meters of a bench when you tap "Discover" — that check happens on our server, and only a true/false result (plus your XP reward) comes back to your device.</li>
+        <li>When you add a bench, its coordinates are stored and shown to every user — that's the point of the app.</li>
+        <li>We keep a record of which benches you've personally discovered, tied to your account, since that record is what your Explorer progress and badges are built on.</li>
+        <li>We do not track or store a continuous history of your movement. We only know where a bench is, and whether you've stood near one.</li>
+      </ul>
+    </section>
+
+    <section class="article" id="p-choices">
+      <h2><span class="num">05</span>Your choices</h2>
+      <ul>
+        <li><strong>Edit or remove</strong> your profile photo, display name, age, and gender at any time from your profile.</li>
+        <li><strong>Block</strong> another user from Settings or their profile — this hides their content from you and yours from them, and removes any follow relationship between you.</li>
+        <li><strong>Report</strong> a bench, photo, or review that violates our terms.</li>
+        <li><strong>Turn notifications on or off</strong> at any time in Settings → Notifications.</li>
+        <li><strong>Replay onboarding</strong> or sign out from Settings.</li>
+        <li><strong>Delete your account</strong> — see the next section for exactly what happens.</li>
+      </ul>
+    </section>
+
+    <section class="article" id="p-retention">
+      <h2><span class="num">06</span>Retention &amp; deletion</h2>
+      <p>We keep your data for as long as your account exists. When you delete your account (Settings → Delete Account):</p>
+      <ul>
+        <li>Your profile, ratings, and reviews are permanently removed.</li>
+        <li>Benches and photos you contributed <strong>stay on the map</strong> for other users to keep discovering, but are no longer attributed to your name.</li>
+        <li>This cannot be undone — there's no recovery window once you confirm.</li>
+      </ul>
+    </section>
+
+    <section class="article" id="p-children">
+      <h2><span class="num">07</span>Children</h2>
+      <p>Bench is not directed at children, and you must be at least 13 years old to create an account. If we learn that someone under 13 has registered, we'll remove that account.</p>
+    </section>
+
+    <section class="article" id="p-security">
+      <h2><span class="num">08</span>Security</h2>
+      <p>We rely on Supabase's infrastructure for encryption in transit and at rest, and access to private fields (like age and gender) is restricted at the database level, not just hidden in the app's interface. No system is perfectly secure, and we can't guarantee absolute protection against every possible attack — but we take reasonable, industry-standard precautions.</p>
+    </section>
+
+    <section class="article" id="p-changes">
+      <h2><span class="num">09</span>Changes to this policy</h2>
+      <p>If we make a material change to how we handle your data, we'll update the effective date at the top of this page and, where appropriate, notify you in the app.</p>
+    </section>
+
+    <section class="article" id="p-contact">
+      <h2><span class="num">10</span>Contact</h2>
+      <p>Questions about this policy, or a request about your data, can go to <a href="mailto:serrasadir1@gmail.com">serrasadir1@gmail.com</a>.</p>
+    </section>
+  </main>
+</div>
+</div>
+
+<div class="doc doc-terms">
+<div class="layout">
+  <nav class="waypoints" aria-label="Terms of Service sections">
+    <p class="wp-label">On this page</p>
+    <a href="#t-intro"><span class="wp-num">00</span>Overview</a>
+    <a href="#t-eligibility"><span class="wp-num">01</span>Eligibility</a>
+    <a href="#t-account"><span class="wp-num">02</span>Your account</a>
+    <a href="#t-conduct"><span class="wp-num">03</span>Content &amp; conduct</a>
+    <a href="#t-locations"><span class="wp-num">04</span>Using bench listings</a>
+    <a href="#t-ip"><span class="wp-num">05</span>Ownership</a>
+    <a href="#t-moderation"><span class="wp-num">06</span>Moderation &amp; termination</a>
+    <a href="#t-disclaimer"><span class="wp-num">07</span>Disclaimers</a>
+    <a href="#t-liability"><span class="wp-num">08</span>Liability</a>
+    <a href="#t-changes"><span class="wp-num">09</span>Changes</a>
+    <a href="#t-law"><span class="wp-num">10</span>Governing law</a>
+    <a href="#t-contact"><span class="wp-num">11</span>Contact</a>
+  </nav>
+
+  <main>
+    <p class="doc-intro" id="t-intro">
+      These terms cover your use of Bench. By creating an account, you agree to them. Read the disclaimer in section 07 in particular — it matters, because Bench points you toward real, physical places you're responsible for visiting safely.
+    </p>
+
+    <section class="article" id="t-eligibility">
+      <h2><span class="num">01</span>Eligibility</h2>
+      <p>You must be at least 13 years old to use Bench. If you're under the age of majority where you live, you should have a parent or guardian's permission.</p>
+    </section>
+
+    <section class="article" id="t-account">
+      <h2><span class="num">02</span>Your account</h2>
+      <ul>
+        <li>You're responsible for the accuracy of the information you give us and for keeping your login credentials to yourself.</li>
+        <li>One account per person. Impersonating someone else, or creating an account to evade a suspension, isn't allowed.</li>
+        <li>You can delete your account at any time from Settings — see the Privacy Policy for exactly what that removes.</li>
+      </ul>
+    </section>
+
+    <section class="article" id="t-conduct">
+      <h2><span class="num">03</span>Content &amp; conduct</h2>
+      <p>Bench works because people submit real benches and honest reviews. In exchange for using it, you agree not to:</p>
+      <ul>
+        <li>Post a bench that doesn't exist, isn't public, or that you don't have a reasonable basis to believe is safe and accessible to visit.</li>
+        <li>Post photos, reviews, or comments that are harassing, hateful, sexually explicit, or that contain someone else's private information without consent.</li>
+        <li>Rate or review a bench you haven't actually discovered — the app enforces this technically for ratings, but the same standard applies in spirit to comments.</li>
+        <li>Use the block and report tools in bad faith, or attempt to circumvent a block.</li>
+        <li>Automate interactions with Bench (scraping, scripted accounts, or artificially inflating ratings, follows, or XP) outside of the app's normal interface.</li>
+      </ul>
+      <p>You keep the rights to what you post, but by posting it, you give Bench a license to display it in the app to other users, in the way the app is designed to (a bench photo on the map, a review under a bench, etc.).</p>
+    </section>
+
+    <section class="article" id="t-locations">
+      <h2><span class="num">04</span>Using bench listings</h2>
+      <p>Bench listings, ratings, and reviews are submitted by users, not verified by us before they appear. A bench's existence, condition, and accessibility can change after it's posted, or may simply be wrong. <strong>Use your own judgment about whether a location is safe to visit</strong>, especially at night, alone, or in unfamiliar areas — Bench is a discovery tool, not a safety guarantee.</p>
+    </section>
+
+    <section class="article" id="t-ip">
+      <h2><span class="num">05</span>Ownership</h2>
+      <p>The Bench app itself — its design, code, and branding — belongs to us. The content you post belongs to you, subject to the license described in section 03.</p>
+    </section>
+
+    <section class="article" id="t-moderation">
+      <h2><span class="num">06</span>Moderation &amp; termination</h2>
+      <p>We review reports filed against content and accounts. If something clearly violates these terms, we may remove it, or suspend or delete the account responsible, without advance notice. You can also delete your own account at any time.</p>
+    </section>
+
+    <section class="article" id="t-disclaimer">
+      <h2><span class="num">07</span>Disclaimers</h2>
+      <p>Bench is provided "as is." We don't own, maintain, or inspect any of the physical benches or locations listed in the app, and we make no promise that a listed bench is currently there, safe, or accessible. Visiting any location shown in Bench is entirely at your own risk.</p>
+    </section>
+
+    <section class="article" id="t-liability">
+      <h2><span class="num">08</span>Limitation of liability</h2>
+      <p>To the fullest extent the law allows, Bench and its creators aren't liable for any injury, loss, or damage arising from your use of the app or your visit to any location discovered through it.</p>
+    </section>
+
+    <section class="article" id="t-changes">
+      <h2><span class="num">09</span>Changes to these terms</h2>
+      <p>We may update these terms as the app changes. Continuing to use Bench after an update means you accept the revised terms.</p>
+    </section>
+
+    <section class="article" id="t-law">
+      <h2><span class="num">10</span>Governing law</h2>
+      <p>These terms are governed by the laws of <strong>Türkiye</strong>, without regard to conflict-of-law principles.</p>
+    </section>
+
+    <section class="article" id="t-contact">
+      <h2><span class="num">11</span>Contact</h2>
+      <p>Questions about these terms can go to <a href="mailto:serrasadir1@gmail.com">serrasadir1@gmail.com</a>.</p>
+    </section>
+  </main>
+</div>
+</div>
+
+<footer class="colophon">
+  <div class="inner">
+    <span>Bench — a map of good places to sit.</span>
+    <span>Last updated 8 Jul 2026</span>
+  </div>
+</footer>
